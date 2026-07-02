@@ -1,0 +1,59 @@
+/* Hex Editor Theme CSS Variables */
+:root {
+  /* Light theme */
+  --hex-bg-primary: #FFFFFF;
+  --hex-bg-secondary: #F5F5F5;
+  --hex-bg-editor: #FAFAFA;
+  --hex-text-primary: #212121;
+  --hex-text-secondary: #757575;
+  --hex-border-color: #E0E0E0;
+
+  --hex-offset-color: #607D8B;
+  --hex-byte-color: #C62828;
+  --hex-ascii-color: #2E7D32;
+  --hex-null-byte: #BDBDBD;
+
+  --hex-highlight-search: #FFD700;
+  --hex-highlight-selection: #42A5F5;
+  --hex-highlight-editing: #FFC107;
+
+  --hex-region-header: rgba(123, 31, 162, 0.15);
+  --hex-region-data: rgba(21, 101, 192, 0.15);
+  --hex-region-directory: rgba(0, 131, 143, 0.15);
+  --hex-region-metadata: rgba(85, 139, 47, 0.15);
+  --hex-region-footer: rgba(230, 81, 0, 0.15);
+  --hex-region-code: rgba(173, 20, 87, 0.15);
+  --hex-region-unknown: rgba(117, 117, 117, 0.15);
+
+  --hex-row-height: 22px;
+  --hex-cell-width: 2rem;
+  --hex-ascii-width: 1rem;
+  --hex-offset-width: 10rem;
+}
+
+.dark {
+  /* Dark theme overrides */
+  --hex-bg-primary: #121212;
+  --hex-bg-secondary: #1E1E1E;
+  --hex-bg-editor: #181818;
+  --hex-text-primary: #E0E0E0;
+  --hex-text-secondary: #9E9E9E;
+  --hex-border-color: #424242;
+
+  --hex-offset-color: #90A4AE;
+  --hex-byte-color: #EF9A9A;
+  --hex-ascii-color: #A5D6A7;
+  --hex-null-byte: #616161;
+
+  --hex-highlight-search: rgba(255, 215, 0, 0.6);
+  --hex-highlight-selection: rgba(66, 165, 245, 0.5);
+  --hex-highlight-editing: rgba(255, 193, 7, 0.5);
+
+  --hex-region-header: rgba(123, 31, 162, 0.3);
+  --hex-region-data: rgba(21, 101, 192, 0.3);
+  --hex-region-directory: rgba(0, 131, 143, 0.3);
+  --hex-region-metadata: rgba(85, 139, 47, 0.3);
+  --hex-region-footer: rgba(230, 81, 0, 0.3);
+  --hex-region-code: rgba(173, 20, 87, 0.3);
+  --hex-region-unknown: rgba(117, 117, 117, 0.3);
+}

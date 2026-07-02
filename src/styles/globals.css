@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@layer components {
+  .hex-cell {
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 20px;
+    width: 2rem;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    padding: 1px 2px;
+    border: 1px solid transparent;
+    transition: background-color 0.1s, border-color 0.1s;
+  }
+
+  .hex-cell:hover {
+    background-color: rgba(66, 165, 245, 0.15);
+  }
+
+  .hex-cell.selected {
+    background-color: rgba(66, 165, 245, 0.35);
+    border-color: rgba(66, 165, 245, 0.6);
+  }
+
+  .hex-cell.editing {
+    background-color: rgba(255, 215, 0, 0.3);
+    border-color: #FFD700;
+  }
+
+  .hex-cell.search-highlight {
+    background-color: rgba(255, 215, 0, 0.5);
+  }
+
+  .hex-cell.region-header {
+    background-color: rgba(123, 31, 162, 0.2);
+  }
+
+  .hex-cell.region-data {
+    background-color: rgba(21, 101, 192, 0.2);
+  }
+
+  .hex-cell.region-directory {
+    background-color: rgba(0, 131, 143, 0.2);
+  }
+
+  .hex-cell.region-metadata {
+    background-color: rgba(85, 139, 47, 0.2);
+  }
+
+  .hex-cell.region-footer {
+    background-color: rgba(230, 81, 0, 0.2);
+  }
+
+  .hex-cell.region-code {
+    background-color: rgba(173, 20, 87, 0.2);
+  }
+
+  .ascii-cell {
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 20px;
+    width: 1rem;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    padding: 1px 1px;
+    border: 1px solid transparent;
+    transition: background-color 0.1s;
+  }
+
+  .ascii-cell:hover {
+    background-color: rgba(66, 165, 245, 0.15);
+  }
+
+  .ascii-cell.selected {
+    background-color: rgba(66, 165, 245, 0.35);
+  }
+
+  .ascii-cell.search-highlight {
+    background-color: rgba(255, 215, 0, 0.5);
+  }
+
+  .offset-cell {
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 12px;
+    line-height: 20px;
+    color: #607D8B;
+    padding: 1px 4px;
+    user-select: none;
+    min-width: 10rem;
+  }
+
+  .hex-row {
+    display: flex;
+    align-items: center;
+    height: 22px;
+    line-height: 22px;
+  }
+
+  .hex-separator {
+    width: 12px;
+    text-align: center;
+    color: #757575;
+    user-select: none;
+  }
+}
